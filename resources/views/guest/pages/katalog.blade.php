@@ -162,7 +162,7 @@
                         <div class="thumb">
                             <img src="{{ asset('storage/' . optional($produk->fotoProduk->first())->file_foto_produk) }}"
                                 alt="{{ $produk->nama_produk }}"
-                                onerror="this.onerror=null;this.src='{{ asset('images/produk-default.jpg') }}';">
+                                onerror="this.onerror=null;this.src='{{ asset('assets/images/produk-default.jpg') }}';">
                         </div>
                         <div class="down-content">
                             <h4>{{ $produk->nama_produk }}</h4>

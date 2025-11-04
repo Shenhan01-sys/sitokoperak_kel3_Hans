@@ -119,6 +119,23 @@
                             <p>{{ $produk->deskripsi }}</p>
                         </div>
 
+                        <div class="checkout-buttons">
+                            <div class="row">
+                                <div class="col-md-6 mb-2">
+                                    <a href="/" class="btn btn-primary w-100 btn-lg">
+                                        Beli Sekarang<br>
+                                        Rp {{ number_format($produk->harga, 0, ',', '.') }}
+                                    </a>
+                                </div>
+                                <div class="col-md-6 mb-7">
+                                    <a href="/" class="btn btn-secondary w-100 btn-lg d-flex" style="font-size: 18px;">
+                                        <i class="fa fa-shopping-cart" style="font-size: 30px; margin-right: 8px;"></i>
+                                        Masukan keranjang
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </div>
